@@ -14,19 +14,24 @@
                 Style="{StaticResource Headline}"
                 SemanticProperties.HeadingLevel="Level1" />
 
+            <Label
+                x:Name="ExibirNumeroLabel"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level2" />
+
             <Picker
-                x:Name="QtdLados"
+                x:Name="QtdLadosPck"
                 Title="Escolha seu Dado">
 
                 <Picker.Items>
-                    
-                    <x:Array Type="{x:Type x:String}">
+
+                        <x:String>1</x:String>
                         <x:String>4</x:String>
                         <x:String>6</x:String>
                         <x:String>10</x:String>
                         <x:String>20</x:String>
+                        <x:String>69</x:String>
                         <x:String>100</x:String>
-                    </x:Array>
                     
                 </Picker.Items>
                 
@@ -34,7 +39,7 @@
 
             <Button
                 x:Name="RolarDadoBtn"
-                Text="Click me para rodar o seu dado." 
+                Text="Clique me para rodar o seu dado." 
                 SemanticProperties.Hint="Counts the number of times you click"
                 Clicked="RolarDadoBtn_Clicked"
                 HorizontalOptions="Fill" />
